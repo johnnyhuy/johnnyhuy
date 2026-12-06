@@ -42,15 +42,6 @@ Workdays go to developer platforms and AI adoption. Off-hours I ship open source
 ### Legacy
 
 - 📅 **[laravel-appointment-booking-system](https://github.com/johnnyhuy/laravel-appointment-booking-system)** - appointment booking in Laravel, people still open issues
-- 🔀 **[actions-discord-git-webhook](https://github.com/johnnyhuy/actions-discord-git-webhook)** - GitHub Actions webhook for Discord rich embeds
-- 📕 **[laravel-useful-commonmark-extension](https://github.com/johnnyhuy/laravel-useful-commonmark-extension)** - CommonMark for Laravel
-- 🛠️ **[skillet](https://github.com/echohello-dev/skillet)** - CLI to pull Agent Skills anywhere, anytime
-- 🪝 **[runner-container-hooks](https://github.com/echohello-dev/runner-container-hooks)** - better GitHub Actions container hooks
-- ⏱️ **[prometheus-toggl-track-exporter](https://github.com/echohello-dev/prometheus-toggl-track-exporter)** - Toggl Track metrics in Prometheus
-- 🔀 **[terraform-provider-openrouter](https://github.com/echohello-dev/terraform-provider-openrouter)** - manage OpenRouter resources
-- 🛡️ **[terraform-provider-discord](https://github.com/echohello-dev/terraform-provider-discord)** - manage Discord resources
-- 🎉 **[yell](https://github.com/echohello-dev/yell)** - Kahoot/Menti-style live quizzes with a spin
-- 🎮 **[basebound](https://github.com/echohello-dev/basebound)** - s&box base-building gamemode
 
 ## What I'm Doing
 
