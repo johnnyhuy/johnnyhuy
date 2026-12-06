@@ -18,16 +18,26 @@ Workdays go to developer platforms and AI adoption. Off-hours I ship open source
 - ✈️ **[supaplane](https://github.com/supaplane/supaplane)** - bring your coding agents and friends; import your harnesses and fly them in parallel from desktop, web, or phone
 - 🔧 **[hoist](https://github.com/echohello-dev/hoist)** - install AI coding tools, authenticate via SSO, route through your enterprise gateway, one workflow
 - 🌐 **[opengateway](https://github.com/echohello-dev/opengateway)** - an open AI gateway
+- 🤖 **[pidex](https://github.com/echohello-dev/pidex)** - yet another coding agent harness with Pi
+- ⚖️ **[jevctl](https://github.com/echohello-dev/jevctl)** - CLI for typed AI judgments via TypeSafe or OpenRouter
+- 🧠 **[jev-mcp](https://github.com/echohello-dev/jev-mcp)** - MCP server exposing TypeSafe/OpenRouter judgments as five tools
+- 🟣 **[discord-mcp](https://github.com/echohello-dev/discord-mcp)** - Discord MCP server for Claude, Codex and OpenCode
+- 🔗 **[linkedin-mcp](https://github.com/echohello-dev/linkedin-mcp)** - LinkedIn MCP server for profile and text posts
 
 ### Platform Engineering
 
 - 🚪 **[backstage](https://github.com/echohello-dev/backstage)** - production-ready Backstage in a showcase environment
 - 📈 **[prometheus-todoist-exporter](https://github.com/echohello-dev/prometheus-todoist-exporter)** - Todoist metrics in Prometheus
+- ☸️ **[karpenter-provider-hetzner](https://github.com/echohello-dev/karpenter-provider-hetzner)** - Karpenter cloud provider for Hetzner Cloud
+- 📡 **[feedhub](https://github.com/echohello-dev/feedhub)** - generic RSS to Discord worker, fork-and-go GitHub Action
 
 ### Apps & Experiments
 
 - 💪 **[betterfit](https://github.com/echohello-dev/betterfit)** - workout tracker with auto-tracking, Swift and Apple Watch
 - 💬 **[wingman](https://github.com/echohello-dev/wingman)** - Slackbot that sharpens channel responses with RAG
+- 🕹️ **[openyr](https://github.com/johnnyhuy/openyr)** - native reverse-engineered Red Alert 2 Yuri's Revenge for macOS
+- 🏎️ **[s2000-digital-dash](https://github.com/johnnyhuy/s2000-digital-dash)** - unofficial Honda S2000 digital dash overlay
+- 🧪 **[vibes](https://github.com/johnnyhuy/vibes)** - kitchen sink of small AI-tool experiments
 
 ### Legacy
 
